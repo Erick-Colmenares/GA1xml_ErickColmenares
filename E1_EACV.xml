@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaración XML: Versión y codificación--> <!--EACV-->
+<catalogo> <!--Elemento raíz único del documento--> <!--EACV-->
+    <libro id = "bk101"> <!--Elemento hijo con atributo "id"--> <!--EACV-->
+        <titulo>Programación en Java</titulo> <!--Texto del título--> <!--EACV-->
+        <autor>Erick Colmenares</autor> <!-- Autor del libro--> <!--EACV-->
+        <precio moneda = "USD">25.50</precio> <!--Elemento con atributo y contenido númerico--> <!--EACV-->
+        <publicacion>2023/09/01</publicacion> <!--Fecha en formato ISO 8601--> <!--EACV-->
+    </libro>
+</catalogo>

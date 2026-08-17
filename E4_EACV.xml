@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?> <!--Declaración XML: Versión y codificación--> <!--EACV-->
+<!--Elemento raíz--> <!--EACV-->
+<empleados>
+    <!--Elementos hijos con atributo "empleado"--> <!--EACV-->
+    <empleado>
+        <nombre>Erick</nombre> <!--Nombre del empleado--> <!--EACV-->
+        <apellido>Colmenares</apellido> <!--Apellido del empleado--> <!--EACV-->
+        <edad>17</edad> <!--Edad del empleado--> <!--EACV-->
+        <departamento>Marketing</departamento> <!--Departamento donde vive el empleado--> <!--EACV-->
+        <cargo>Gerente de Marketing</cargo> <!--Cargo del empleado--> <!--EACV-->
+    </empleado>
+    <empleado>
+        <nombre>Denilsson</nombre>
+        <apellido>Castro</apellido>
+        <departamento>Tecnología</departamento>
+        <cargo>Programador</cargo>
+    </empleado>
+    <empleado>
+        <nombre>Cesar</nombre>
+        <apellido>Hernández</apellido>
+        <departamento>Tecnología</departamento>
+        <cargo>Gerente de TI</cargo>
+    </empleado>
+</empleados>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaración XML: Versión y codificación--> <!--EACV-->
+<!--Elemento raíz--> <!--EACV-->
+<libros>
+    <!--Elementos hijos con atributo "libro"--> <!--EACV-->
+    <libro titulo = "Cien Años de Soledad" autor = "Gabriel García Márquez" año = "1967"/>
+    <libro titulo = "1984" autor = "George Orwell" año = "1949"/>
+    <libro titulo = "El Gran Gatsby" autor = "F. Scott Fitzgerald" año = "1925"/>
+</libros>

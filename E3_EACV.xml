@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?> <!--Declaración XML: Versión y codificación--> <!--EACV-->
+<!--Elemento raíz--> <!--EACV-->
+<catalogo>
+    <!--Elementos hijos con atributo "producto"--> <!--EACV-->
+    <producto>
+        <!--Nombre del producto--> <!--EACV-->
+        <nombre>Smartphone XYZ</nombre>
+        <!--Descripción del producto--> <!--EACV-->
+        <descripcion>Un Smartphone avanzado con excelentes características</descripcion>
+        <!--Precio del producto--> <!--EACV-->
+        <precio>499.99</precio>
+        <!--Elementos raíz con las características del producto"--> <!--EACV-->
+        <caracteristicas>
+            <!--Elementos hijos con atributo "caracteristica"--> <!--EACV-->
+            <caracteristica nombre = "Pantalla">5.5 Pulgadas</caracteristica>
+            <caracteristica nombre = "Procesador">Snapdragon 855</caracteristica>
+            <caracteristica nombre = "Memoria RAM">6 GB</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Tablet ABC</nombre>
+        <descripcion>Una tablet versátil para el trabajo y el entretenimiento</descripcion>
+        <precio>299.99</precio>
+        <caracteristicas>
+            <caracteristica nombre = "Pantalla">10.1 Pulgadas</caracteristica>
+            <caracteristica nombre = "Procesador">Intel Core i5</caracteristica>
+            <caracteristica nombre = "Memoria Interna">128 GB</caracteristica>
+            <caracteristica nombre = "Sistema Operativo">Android 10</caracteristica>
+        </caracteristicas>
+    </producto>
+</catalogo>
